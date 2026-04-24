@@ -6,4 +6,4 @@ Welcome to the AniTrack wiki. Use the sidebar to navigate between pages.
 
 - [[User Guide]]
 - [[Technical Overview]]
-- [[API Reference]]
+- [[Images of Pages]]
