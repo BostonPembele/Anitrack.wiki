@@ -39,12 +39,6 @@ Tap any anime card to open the Detail page which shows:
 3. Tap any entry to go back to its detail page
 4. Swipe left on any entry to delete it
 
-## Sharing an Anime
-
-1. Open any anime Detail page
-2. Tap the **Share** button
-3. Choose any app to share to such as WhatsApp or Instagram
-
 ## Viewing Your Stats
 
 Tap **Profile** in the bottom navigation to see:
